@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.LunasMoonFox.shadowworld.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockFeatureMixin",
+    "ChunkGeneratorMixin",
+    "ChunkSectionAccessor",
+    "StructureTemplateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

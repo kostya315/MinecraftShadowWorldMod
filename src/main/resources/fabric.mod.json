@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "shadowworld",
+  "version": "1.0.0",
+  "name": "ShadowWorld",
+  "description": "Shadow world mod, inspired by Myren Eario invention of 1.12.2 glitch",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.LunasMoonFox.shadowworld.client.ShadowworldDataGenerator"
+    ],
+    "client": [
+      "org.LunasMoonFox.shadowworld.client.ShadowworldClient"
+    ],
+    "main": [
+      "org.LunasMoonFox.shadowworld.Shadowworld"
+    ]
+  },
+  "mixins": [
+    "shadowworld.mixins.json",
+    {
+      "config": "shadowworld.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.3",
+    "fabric-api": "*",
+    "minecraft": "1.21.10"
+  }
+}
